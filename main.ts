@@ -1,3 +1,4 @@
+// Steady hands, wet stone, warm glass — hold the crossing till dawn.
 // Banner of the Ninth Lantern — entry hand-in program (Node 22+,
 // standard library only). The game itself is the static site under
 // game/: a canvas tactics battle that plays offline in desktop Chrome.
